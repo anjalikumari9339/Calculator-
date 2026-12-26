@@ -11,6 +11,8 @@ A simple and user-friendly calculator web application.
 - Percentage
 - Clear button
 - Delete button
+- Decimal calculations
+- Responsive design
 
 ## Technologies Used
 - HTML
@@ -22,6 +24,3 @@ A working calculator that performs basic mathematical operations.
 
 ## How to Run
 Open index.html in a web browser.
-
-## Author
-Anjali Kumari
