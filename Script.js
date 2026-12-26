@@ -1,31 +1,27 @@
 
 const display = document.getElementById("display");
 
-// Display numbers and operators
 function appendValue(value) {
     display.value += value;
 }
 
-// Clear all values
 function clearDisplay() {
     display.value = "";
 }
 
-// Delete last character
 function deleteLast() {
     display.value = display.value.slice(0, -1);
 }
 
-// Calculate result
 function calculate() {
     try {
-        const expression = display.value;
+        let expression = display.value;
 
         if (!/^[0-9+\-*/%.() ]+$/.test(expression)) {
             throw new Error("Invalid");
         }
 
-        const result = Function(
+        let result = Function(
             '"use strict"; return (' + expression + ')'
         )();
 
@@ -34,8 +30,7 @@ function calculate() {
         }
 
         display.value = result;
-
-    } catch {
+    } catch (error) {
         display.value = "Error";
     }
 }
