@@ -64,7 +64,3 @@ button:active {
 .equal {
     background: #16a34a;
 }
-
-button:hover {
-    opacity: 0.85;
-}
