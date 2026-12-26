@@ -1,2 +1,27 @@
-# Calculator-
-A simple calculator web application built using HTML, CSS, and JavaScript. It performs basic mathematical operations like addition, subtraction, multiplication, and division.
+
+# Calculator Project
+
+A simple and user-friendly calculator web application.
+
+## Features
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Percentage
+- Clear button
+- Delete button
+
+## Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+## Project Output
+A working calculator that performs basic mathematical operations.
+
+## How to Run
+Open index.html in a web browser.
+
+## Author
+Anjali Kumari
